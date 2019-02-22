@@ -1,5 +1,7 @@
 Welcome to the WWAWing wiki!
 
+ここではWWA Wingの開発情報を提供するWikiです。
+
 ## リファレンス
 近い内に別のサイトに独立するかもしれないです。
 
