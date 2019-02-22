@@ -1,0 +1,47 @@
+パッケージについて
+===
+**このページは現在加筆中です。**
+
+WWA Wingでは [Lerna](https://lernajs.io) によって1つのWWA Wingリポジトリに複数のnpmパッケージが入っています。
+このような複数のパッケージ構成を **monorepo** と言われています。
+
+## 扱い方
+
+### パッケージを新規追加する
+1. `packages` ディレクトリ下にディレクトリを新規作成します。新規作成したディレクトリの名前がパッケージ名となります。
+2. `1.` で作成したディレクトリで `npm init` を実行します。
+    - 名前は `@wwawing/(1.のディレクトリ名)` とします。
+    - バージョンは `0.0.0` とします。
+    - ライセンスは `MIT` とします。
+3. `package.json` が作成されます。
+
+### 既存のWWA Wingパッケージにnpmパッケージを追加する
+ここで言う「追加する」とは、依存関係を加えることです。
+
+npmパッケージは、元々Node.jsのソフトウェアパッケージとして利用されていました。OSSとして公開されているライブラリに依存関係を加えることで、簡単かつわかりやすくソフトウェアを構築することができます。
+
+```
+lerna add (npmパッケージ名)
+```
+
+特定のWWA Wingパッケージにのみ作成する場合は、以下のように `--scope` を追加します。
+
+```
+lerna add (npmパッケージ名) --scope=(WWA Wingパッケージ名)
+```
+
+`devDependencies` に追加したい場合は、以下のように `--dev` を追加します。上記の `--scope` との併用も可能です。
+- 💡 package.json にある `dependencies` はWWA Wingの動作で、 `devDependencies` はWWA Wingの開発で必要なパッケージを定義しています。
+
+```
+lerna add (npmパッケージ名) --dev
+```
+
+- https://github.com/lerna/lerna/tree/master/commands/add#readme
+- https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file
+
+## 注意事項
+各パッケージは Lerna によって管理されているため、以下の点にご注意ください。
+誤った使い方をすると、WWA Wingが正常に動作できなくなります。
+
+- 各パッケージのディレクトリで `npm install` をしない( `npm run bootstrap` か `npm add` を実行してください )。
