@@ -13,3 +13,4 @@ Welcome to the WWAWing wiki!
 ## 開発しよう
 - [[開発環境の構築方法|GettingStarted]]
 - [[パッケージについて|Package]]
+- [[Loaderが返すデータについて|WWAData]]
