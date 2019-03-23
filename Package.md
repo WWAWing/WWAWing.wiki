@@ -36,6 +36,8 @@ lerna add (npmパッケージ名) --scope=(WWA Wingパッケージ名)
 lerna add typescript --scope=@wwawing/engine
 ```
 
+また、**既存のWWA Wingパッケージのnpmパッケージをアップデートしたい場合も、上記のように追加を行います**。
+
 `devDependencies` に追加したい場合は、以下のように `--dev` を追加します。上記の `--scope` との併用も可能です。
 - 💡 package.json にある `dependencies` はWWA Wingの動作で、 `devDependencies` はWWA Wingの開発で必要なパッケージを定義しています。
 
