@@ -1,7 +1,5 @@
 パッケージについて
 ===
-**このページは現在加筆中です。**
-
 WWA Wingでは [Lerna](https://lernajs.io) によって1つのWWA Wingリポジトリに複数のnpmパッケージが入っています。
 このような複数のパッケージ構成を **monorepo** と言われています。
 
@@ -24,10 +22,18 @@ npmパッケージは、元々Node.jsのソフトウェアパッケージとし�
 lerna add (npmパッケージ名)
 ```
 
-特定のWWA Wingパッケージにのみ作成する場合は、以下のように `--scope` を追加します。
+ただし、上記の場合は **すべてのWWA Wingパッケージ** に依存関係を加えます。
+
+特定のWWA Wingパッケージにのみnpmパッケージを作成する場合は、以下のように `--scope` を追加します。
 
 ```
 lerna add (npmパッケージ名) --scope=(WWA Wingパッケージ名)
+```
+
+ですので、WWA Wingの engine に TypeScript を追加したい場合は以下の通りとします。
+
+```
+lerna add typescript --scope=@wwawing/engine
 ```
 
 `devDependencies` に追加したい場合は、以下のように `--dev` を追加します。上記の `--scope` との併用も可能です。
