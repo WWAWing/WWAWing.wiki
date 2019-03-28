@@ -19,7 +19,7 @@ WWA Wingでは [Lerna](https://lernajs.io) によって1つのWWA Wingリポジ�
 npmパッケージは、元々Node.jsのソフトウェアパッケージとして利用されていました。OSSとして公開されているライブラリに依存関係を加えることで、簡単かつわかりやすくソフトウェアを構築することができます。
 
 ```
-lerna add (npmパッケージ名)
+npx lerna add (npmパッケージ名)
 ```
 
 ただし、上記の場合は **すべてのWWA Wingパッケージ** に依存関係を加えます。
@@ -27,13 +27,13 @@ lerna add (npmパッケージ名)
 特定のWWA Wingパッケージにのみnpmパッケージを作成する場合は、以下のように `--scope` を追加します。
 
 ```
-lerna add (npmパッケージ名) --scope=(WWA Wingパッケージ名)
+npx lerna add (npmパッケージ名) --scope=(WWA Wingパッケージ名)
 ```
 
 ですので、WWA Wingの engine に TypeScript を追加したい場合は以下の通りとします。
 
 ```
-lerna add typescript --scope=@wwawing/engine
+npx lerna add typescript --scope=@wwawing/engine
 ```
 
 また、**既存のWWA Wingパッケージのnpmパッケージをアップデートしたい場合も、上記のように追加を行います**。
@@ -42,7 +42,7 @@ lerna add typescript --scope=@wwawing/engine
 - 💡 package.json にある `dependencies` はWWA Wingの動作で、 `devDependencies` はWWA Wingの開発で必要なパッケージを定義しています。
 
 ```
-lerna add (npmパッケージ名) --dev
+npx lerna add (npmパッケージ名) --dev
 ```
 
 - https://github.com/lerna/lerna/tree/master/commands/add#readme
