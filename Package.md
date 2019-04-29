@@ -6,12 +6,16 @@ WWA Wingでは [Lerna](https://lernajs.io) によって1つのWWA Wingリポジ�
 ## 扱い方
 
 ### パッケージを新規追加する
-1. `packages` ディレクトリ下にディレクトリを新規作成します。新規作成したディレクトリの名前がパッケージ名となります。
-2. `1.` で作成したディレクトリで `npm init` を実行します。
-    - 名前は `@wwawing/(1.のディレクトリ名)` とします。
-    - バージョンは `0.0.0` とします。
-    - ライセンスは `MIT` とします。
-3. `package.json` が作成されます。
+1. `npx lerna create (パッケージ名)` を実行します。
+    - `package name` は `@wwawing/(1.のディレクトリ名)` とします。
+    - `version` は `0.0.0` とします。
+    - `description` にはそのパッケージについて簡単な説明を入力します。
+    - `keywords` にはそのパッケージに関する単語を入力します。わからない場合は空欄のままでも構いません。
+    - `hogepage` はそのままで構いません。
+    - `license` は `MIT` とします。
+    - `entry point` はそのままで構いませんが、後に変更が必要になった場合はその都度変更してください。
+    - `git repository` はそのままで構いません。
+2. `packages` ディレクトリにパッケージが新しく作成されます。
 
 ### 既存のWWA Wingパッケージにnpmパッケージを追加する
 ここで言う「追加する」とは、依存関係を加えることです。
@@ -38,7 +42,11 @@ npx lerna add typescript --scope=@wwawing/engine
 
 また、**既存のWWA Wingパッケージのnpmパッケージをアップデートしたい場合も、上記のように追加を行います**。
 
+#### devDependencies に含めたい場合
+さて、これまで説明していたのは `dependencies` に含まれることを前提に説明していました。
+ 
 `devDependencies` に追加したい場合は、以下のように `--dev` を追加します。上記の `--scope` との併用も可能です。
+
 - 💡 package.json にある `dependencies` はWWA Wingの動作で、 `devDependencies` はWWA Wingの開発で必要なパッケージを定義しています。
 
 ```
