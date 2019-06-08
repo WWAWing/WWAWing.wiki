@@ -14,3 +14,7 @@ Welcome to the WWAWing wiki!
 - [[開発環境の構築方法|GettingStarted]]
 - [[パッケージについて|Package]]
 - [[Loaderが返すデータについて|WWAData]]
+
+## コントリビューション
+- [[コントリビューションガイドライン|Contributing]]
+- [[ブランチ|Branch]]
