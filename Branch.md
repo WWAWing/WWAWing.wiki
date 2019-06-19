@@ -1,7 +1,7 @@
 ブランチについて
 ===
 
-**この記事は現在執筆中です。**
+**この記事は [Contrbuting](https://github.com/WWAWing/WWAWing/wiki/Contributing) に移行予定です。**
 
 WWA Wingでは、 **Git Flow** による運用方法でブランチを管理しています。
 
