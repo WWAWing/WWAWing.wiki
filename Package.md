@@ -56,6 +56,14 @@ npx lerna add (npmパッケージ名) --dev
 - https://github.com/lerna/lerna/tree/master/commands/add#readme
 - https://docs.npmjs.com/specifying-dependencies-and-devdependencies-in-a-package-json-file
 
+## コマンドについて
+WWA Wing の各 npm パッケージには `npm run ...` で実行できるコマンドが用意されています。
+利用できるコマンドは各 npm パッケージ毎に異なりますが、大体のパッケージは下記のコマンドが用意されています。
+
+- `test` ... テスト (ただし対応しているパッケージのみ実行可能)
+- `build` ... WWA Wing のビルドに必要な実行ファイルの作成
+- `clean` ... `build` で生成された中間ファイルの削除
+
 ## 注意事項
 各パッケージは Lerna によって管理されているため、以下の点にご注意ください。
 誤った使い方をすると、WWA Wingが正常に動作できなくなります。
