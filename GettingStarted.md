@@ -33,13 +33,12 @@ WWA Wingで必要とされている npm パッケージを調達します。
 ```
 # 依存しているライブラリをインストールします
 $ npm install
-$ npm run bootstrap # 内部的に lerna bootstrap が呼ばれます
 $ npm run build # 各種ソースをコンパイルします
 ```
 
 `npm run build` も忘れずに行いましょう。これで開発環境の構築は終了になります。
 
-- 💡 `npm run bootstrap` でうまく動作しない場合は `npm run bootstrap:no-hoist` の実行も検討してください(ただし、消費されるディスク容量は増えます)。
+- 💡 うまく動作しない場合は `npm run bootstrap` や `npm run bootstrap:no-hoist` の実行も検討してください(ただし、 `no-hoist` 付きは消費されるディスク容量は増えます)。
 
 ## 利用方法
 下記コマンドを実行した後に localhost:3000 にアクセスすると、デバッグ用のページが表示されます。
