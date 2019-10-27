@@ -18,4 +18,4 @@
 - (npm に publish される)
 - コミットとタグが生成されるので developブランチへ push ※タグpushを忘れない
 - Pull Request を master ブランチにマージ
-- (hotfixの場合は、リリース終了後、適宜バックポートを実施)
+- (hotfixの場合は、リリース終了後、適宜developブランチへのバックポートを実施)
