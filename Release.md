@@ -6,7 +6,9 @@
 このページは、v3.2.3以降のWWA Wingのリリースフローについて記述します。
 
 ## 通常リリース
-- `develop` ブランチから `master` ブランチにマージするPull Request を作成
+- Pull Request を作成
+  - 通常リリースの場合: master <- develop
+  - hotfix の場合: master <- 作成したhotfixブランチ
 - Wing Team 内でコードレビューを実施, 1名以上のApproveを得る
 - 上げるバージョン`{major, minor, patch, pre}` を決める。
 - マニュアルに更新内容を記述する。
@@ -16,7 +18,4 @@
 - (npm に publish される)
 - コミットとタグが生成されるので developブランチへ push ※タグpushを忘れない
 - Pull Request を master ブランチにマージ
-
-## hotfix のリリース
-- (TBD)
--
+- (hotfixの場合は、リリース終了後、適宜バックポートを実施)
