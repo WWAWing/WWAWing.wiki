@@ -1,1 +1,1 @@
-リポジトリの[CONTRIBUTE.md](https://github.com/WWAWing/WWAWing/blob/develop/CONTRIBUTING.md#リリースしたい-developmaster)にリリース手順に関する記述があります。
+リポジトリの[CONTRIBUTE.md](https://github.com/WWAWing/WWAWing/blob/develop/CONTRIBUTING.md#リリースしたい-developmaster)に、リリース手順に関する記述があります。
