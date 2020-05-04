@@ -32,3 +32,5 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 ## イベント一覧
 | イベント名 | イベントが発生するタイミング | `detail` の内容 |
 | --------- | --------------------------- | ----------------- | 
+| `wwa_startup` | | `{}` |
+| `wwa_start`| | `{}` |
