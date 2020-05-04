@@ -34,4 +34,7 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 | --------- | --------------------------- | ----------------- |  --- |
 | `wwa_startup` | | `{}` | |
 | `wwa_start`| | `{}` | |
-| `wwa_web_audio_set` | 効果音・BGMが WWAオブジェクトの `_audioInstances` の要素に代入された | `{wwaWebAudio: (代入されたインスタンス)}` | 音源のロードが完了したわけではないので注意。 IE11では呼ばれないので注意|
+| `wwa_web_audio_set` | 効果音・BGMが WWAオブジェクトの `_audioInstances` の要素に代入された | `{wwaWebAudio: (代入されたインスタンス)}` | 音源のロードが完了したわけではないので注意。 IE11では呼ばれないので注意 |
+| `wwa_quickload` | Quick Load が完了した | `{}` | |
+| `wwa_restart` | Restart Game が実行された | `{}` | |
+| `wwa_passwordload` | パスワードによるロードが実行された | `{}` | |
