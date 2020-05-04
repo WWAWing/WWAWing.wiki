@@ -7,7 +7,7 @@ WWA Custom Events は、WWA Wing と連携したWebアプリケーションを�
 
 
 ## 利用方法
-まず、WWA Wingが設置されているWebページで、ID「`wwa-wrapper`」のDOM要素を取得してください。
+まず、WWA Wingが設置されているWebページで、ID「`wwa-wrapper`」のDOM要素を取得してください。この解説では、定数 `wwa` に代入することとします。
 
 ```js
 const wwa = document.getElementById("wwa-wrapper");
