@@ -26,3 +26,5 @@ wwa.addEventListener("wwa_quicksave", function (event) {
   console.log(event.detail);
 }); 
 ```
+
+定義した関数の引数で受け取ったオブジェクトのプロパティ `detail` を参照することにより、イベント発生とともに送信されたデータを確認することができます。
