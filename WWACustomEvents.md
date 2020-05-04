@@ -23,6 +23,6 @@ const wwa = document.querySelector("#wwa-wrapper");
 // トランスパイルせずに IE11でも利用できるようにするため、function～の関数定義を用いましたが、
 // IE11を非対応にしたり、トランスパイルしたりするなら、アロー関数でも大丈夫です。
 wwa.addEventListener("wwa_quicksave", function (event) {
-  console.log(event);
+  console.log(event.detail);
 }); 
 ```
