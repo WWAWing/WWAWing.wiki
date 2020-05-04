@@ -32,8 +32,8 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 ## イベント一覧
 | イベント名 | イベントが発生するタイミング | `detail` の内容 | 備考 |
 | --------- | --------------------------- | ----------------- |  --- |
-| `wwa_startup` | | `{}` | |
-| `wwa_start`| | `{}` | |
+| `wwa_startup` | WWA Wing が起動した | `{}` | |
+| `wwa_start`| マップデータのロードが完了した | `{}` | |
 | `wwa_web_audio_set` | 効果音・BGMが WWAオブジェクトの `_audioInstances` の要素に代入された | `{wwaWebAudio: (代入されたインスタンス)}` | 音源のロードが完了したわけではないので注意。 IE11では呼ばれないので注意 |
 | `wwa_quickload` | Quick Load が完了した | `{}` | |
 | `wwa_restart` | Restart Game が完了した | `{}` | |
