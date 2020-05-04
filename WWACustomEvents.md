@@ -16,3 +16,13 @@ or
 ```js
 const wwa = document.querySelector("#wwa-wrapper");
 ```
+
+`wwa.addEventListener` を呼び出し、イベントが実行された時に呼び出したい関数を登録します。ここでは、Quick Save が完了された時に実行される関数を定義してみます。 Quick Save の完了を表すイベント名は `wwa_quicksave` です、
+
+```js
+// トランスパイルせずに IE11でも利用できるようにするため、function～の関数定義を用いましたが、
+// IE11を非対応にしたり、トランスパイルしたりするなら、アロー関数でも大丈夫です。
+wwa.addEventListener("wwa_quicksave", function (event) {
+  console.log(event);
+}); 
+```
