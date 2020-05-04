@@ -41,7 +41,7 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 | `wwa_quicksave` | Quick Save が完了した | `{ data: (セーブデータ), compress: (圧縮されたセーブデータ) }` | |
 | `wwa_passwordsave` | パスワードによるセーブが表示された | `{data: (パスワードに相当するセーブデータ), compress: (圧縮されたセーブデータ) }`| |
 | `wwa_suspend` | 中断が実行された |`{data: (セーブデータ), compress: (圧縮されたセーブデータ)}` |
-| `wwa_window_show` | ウィンドウが表示された | `{name: (ウィンドウ名), element: (ウィンドウのDOM要素), text: (ウィンドウのDOM要素の textContent` | |
+| `wwa_window_show` | ウィンドウが表示された | `{name: (ウィンドウ名), element: (ウィンドウのDOM要素), text: (ウィンドウのDOM要素の textContent}` | |
 | `wwa_window_hide` | ウィンドウが消えた | `{name: (ウィンドウ名) }`
 
 ## `wwa_window_show`, `wwa_window_hide` のウィンドウ名一覧
