@@ -1,2 +1,18 @@
 - ※本リファレンスは、仮設のものです。後ほど正式な場所に移設する可能性が高いので、あらかじめご了承ください。
 - ※本機能は、現在開発中のものですが、[PLiCy Edition](https://github.com/shine-star/WWAWing)では既に利用できます。
+
+# WWA Custom Events の紹介
+
+WWA Custom Events は、WWA Wing と連携したWebアプリケーションを構築するのに便利な機能です。JavaScriptで、特定の種類のイベントが発生した時に実行する処理を記述することができます。
+
+
+## 利用方法
+まず、WWA Wingが設置されているWebページで、ID「`wwa-wrapper`」のDOM要素を取得してください。
+
+```js
+const wwa = document.getElementById("wwa-wrapper");
+```
+or
+```js
+const wwa = document.querySelector("#wwa-wrapper");
+```
