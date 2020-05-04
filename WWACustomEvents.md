@@ -38,5 +38,7 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 | `wwa_quickload` | Quick Load が完了した | `{}` | |
 | `wwa_restart` | Restart Game が完了した | `{}` | |
 | `wwa_passwordload` | パスワードによるロードが完了した | `{}` | |
-| `wwa_quicksave` | Quick Save が完了した | `{ data: (セーブされたデータ), compress: (圧縮されたセーブデータ) }` | |
-| `wwa_passwordsave | パスワードによるセーブが | | |
+| `wwa_quicksave` | Quick Save が完了した | `{ data: (セーブデータ), compress: (圧縮されたセーブデータ) }` | |
+| `wwa_passwordsave` | パスワードによるセーブが表示された | `{data: (パスワードに相当するセーブデータ), compress: (圧縮されたセーブデータ) }`| |
+| `wwa_suspend` | 中断が実行された |`{data: (セーブデータ), compress: (圧縮されたセーブデータ)} |
+| `wwa_window_show` | | | |
