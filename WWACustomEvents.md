@@ -43,3 +43,11 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 | `wwa_suspend` | 中断が実行された |`{data: (セーブデータ), compress: (圧縮されたセーブデータ)}` |
 | `wwa_window_show` | ウィンドウが表示された | `{name: (ウィンドウ名), element: (ウィンドウのDOM要素), text: (ウィンドウのDOM要素の textContent` | |
 | `wwa_window_hide` | ウィンドウが消えた | `{name: (ウィンドウ名) }`
+
+## `wwa_window_show`, `wwa_window_hide` のウィンドウ名一覧
+| ウィンドウ名 | 説明 |
+| --- | --- |
+| MonsterWindow | 戦闘中に表示されるモンスターのステータスウィンドウ |
+| ScoreWindow | スコア表示 |
+| MessageWindow | 通常メッセージ・システムメッセージのウィンドウ |
+| TextWindow | その他のウィンドウ  |
