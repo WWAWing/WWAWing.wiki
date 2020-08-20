@@ -3,6 +3,8 @@
 WWA Wingでは [Lerna](https://lernajs.io) によって1つのWWA Wingリポジトリに複数のnpmパッケージが入っています。
 このような複数のパッケージ構成を **monorepo** と言われています。
 
+WWA Wing で構成されている npm パッケージはリポジトリの packages ディレクトリで確認できます。
+
 ## 扱い方
 
 ### パッケージを新規追加する
