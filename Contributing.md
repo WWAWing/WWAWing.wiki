@@ -1,1 +1,0 @@
-リポジトリの [CONTRIBUTING.md](https://github.com/WWAWing/WWAWing/blob/develop/CONTRIBUTING.md) をご覧ください。
