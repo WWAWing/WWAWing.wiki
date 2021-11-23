@@ -1,5 +1,8 @@
-- ※本リファレンスは、仮設のものです。後ほど正式な場所に移設する可能性が高いので、あらかじめご了承ください。
+- **WWA Custom Events の内容は、下記ページに移転しました。**
+  - https://wwawing.notion.site/WWA-Custom-Events-87216491982241efa3679a22d9ca478b
 
+移転前の内容は、下記を参照してください。
+<details>
 # WWA Custom Events の紹介
 
 WWA Custom Events は、WWA Wing と連携したWebアプリケーションを構築するのに便利な機能です。JavaScriptで、特定の種類のイベントが発生した時に実行する処理を記述することができます。
@@ -49,3 +52,4 @@ wwa.addEventListener("wwa_quicksave", function (event) {
 | ScoreWindow | スコア表示 |
 | MessageWindow | 通常メッセージ・システムメッセージのウィンドウ |
 | TextWindow | その他のウィンドウ  |
+</details>
