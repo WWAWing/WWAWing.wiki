@@ -1,3 +1,7 @@
+マクロ一覧は https://www.notion.so/wwawing/eaaeb453a5054474aaecf34e4d66b534?v=6339f153810040f4877101ed6d3cd04f に移転しました。
+
+以下は移転前のコンテンツです
+<details>
 # ver 3.0追加分
 - `<P>`
   - 改行タグ
@@ -205,3 +209,4 @@
 ```
 
 ```
+</details>
