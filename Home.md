@@ -8,7 +8,7 @@ Welcome to the WWAWing wiki!
 * [[実装したいマクロ]]
 
 ## 関連情報
-* [[WWAX]] ※未実装
+* [[WWAX]] (WWA Wing では原則実装していません)
 
 ## 開発しよう
 - [[開発環境の構築方法|GettingStarted]]
